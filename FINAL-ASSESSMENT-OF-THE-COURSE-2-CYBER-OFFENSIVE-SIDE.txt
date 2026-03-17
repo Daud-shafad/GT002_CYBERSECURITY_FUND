@@ -1,0 +1,365 @@
+Final assessment
+
+Let’s help you retain what you’ve learned and show what you know!
+
+ 
+
+Brain science reveals that the more you exercise your brain in using the information you learn, such as recalling the information by taking a quiz, by discussing it with others, and applying it, the more you’ll remember!
+
+ 
+
+This is a 15-question final assessment. You must get 80 percent to pass it. Don’t worry though! If you aren’t successful at first, you may review the course content and retake the quiz as many times as needed for your course completion.
+
+ 
+
+Select START QUIZ to begin.
+
+
+If this is a repeat attempt, select TAKE AGAIN.
+
+START QUIZ
+
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+
+Question
+01/15
+
+Anders leads the cybersecurity team for SecureNest Investments, a prominent national financial institution. He learns through threat intelligence that a hacktivist group might attack his organization in response to the CEO’s alleged support for a controversial political candidate. He plans to discuss the situation with company leadership and detail his plan for combatting this threat.
+
+- What is the most appropriate strategy for Anders to outline in his plan?
+
+A- Review employees’ social media profiles for signs of affiliation with the hacktivists.
+
+B- Start a task force that examines the company’s data encryption policies.
+
+C- Confirm that defenses can cope with an extended disruptive attack.
+
+D- Deploy fully coordinated defenses around every aspect of the organization.
+
+__________THE CORRECT ANSWER IS (C)
+
+NOTE: CORRECT! In cybersecurity strategy, you must match your defense to the specific motives and methods of the threat actor.
+The Threat Actor: Hacktivists.
+Their Goal: Not usually to steal money or secrets (like a criminal), but to cause embarrassment or disruption to make a political point.
+Their Method: They almost always use DDoS (Distributed Denial of Service) attacks to crash websites or "defacement" to post messages on the company's homepage. These are disruptive attacks.
+The Strategy: Because hacktivists want to "shame" the company, they will often keep the attack going for days or weeks. Anders needs to ensure the company’s Business Continuity and DDoS mitigation can survive a long-term battle.
+
+
+
+
+
+
+Question
+02/15
+
+Gracie is a cybersecurity professional at her company. One of her responsibilities is periodically running version detection scans on company devices.
+
+- Why would a cybersecurity professional such as Gracie run a version detection scan?
+
+A- To intercept communication between hosts.
+
+B- To perform an inventory of all network devices.
+
+C- To find administrator credentials coded into software.
+
+D- To discover outdated software running on targets.
+
+__________THE CORRECT ANSWER IS (D)
+
+NOTE: Correct! Version detection reveals the version numbers of software running on the host. If the software is outdated with a known vulnerability, a cyberattacker can exploit it. Therefore, Gracie would run version detection scans periodically to find outdated software running on company devices. Then, she can flag any outdated software for updating.
+
+
+
+Question
+03/15
+
+Imagine that you’re using Zenmap to scan a host.
+
+- What information about the host do you need to perform your scan?
+
+A- Operating system
+
+B- Server software
+
+C- Port number
+
+D- Web address
+
+__________THE CORRECT ANSWER IS (D)
+
+NOTE: Correct! To scan a host by using Zenmap, you must know the target host’s web address.
+
+
+
+
+Question
+04/15
+
+Rhonda is a cybersecurity professional for a major tech company. One day, she receives an alert indicating that someone or something has gained unauthorized access to the company’s system. Rhonda investigates the event and decides that the intruder is a cyberattacker. To predict techniques that the attacker might use next, Rhonda checks the MITRE ATT&CK matrix. View the provided screenshot for reference; it shows an excerpt from the matrix.
+
+- Which of the following items listed in the MITRE ATT&CK matrix is a technique that the attacker might use as part of the attack?
+
+Select all that apply.
+
+An excerpt from the MITRE ATT&CK matrix. It shows two columns. The first column, Privilege Escalation, includes five items: Abuse Elevation Control Mechanism; Access Token Manipulation; Account Manipulation; Boot or Logon Autostart Execution; and Boot or Logon Initialization Scripts. The second column, Defense Evasion, includes eight items: Abuse Elevation Control Mechanism; Access Token Manipulation; BITS Jobs; Build Image on Host; Debugger Evasion; Deobfuscate/Decode Files or Information; Deploy Container; and Direct Volume Access.
+
+A- Account manipulation
+
+B- Debugger evasion
+
+C- Privilege escalation
+
+D- Defense evasion
+
+__________THE CORRECT ANSWERS WILL BE (A AND B)
+
+NOTE: CORRECT! Explanation:
+The MITRE ATT&CK matrix is organized into Tactics (the attacker's goals) and Techniques (how they achieve those goals). To answer this correctly, you must distinguish between the "headings" and the "items" listed under them in your screenshot. 
+A. Account manipulation is a Technique listed under the "Privilege Escalation" column.
+B. Debugger evasion is a Technique listed under the "Defense Evasion" column
+
+Why other options are incorrect
+❌ C. Privilege escalation is a Tactic, not a technique. In the matrix, it acts as the category header (the goal). The techniques are the specific actions listed underneath it.
+❌ D. Defense evasion is also a Tactic (category header). It describes the attacker's overall objective of trying to avoid detection, while the items listed under it (like BITS Jobs or Debugger Evasion) are the actual techniques used to do so.
+
+
+
+
+Question
+05/15
+
+You access a website using the same URL that you frequently use to access it. You notice that the website looks different now, and the URL seems slightly different in the address bar.
+
+- Which type of cyberattack does this scenario represent?
+
+A- Domain Name System (DNS) attack
+
+B- Man-in-the-middle (MitM) attack
+
+C- Structured query language (SQL) injection
+
+D- Denial-of-service (DoS) attack
+
+__________THE CORRECT ANSWER IS (A)
+
+NOTE: Correct! This scenario likely represents a Domain Name System (DNS) attack, such as DNS spoofing or domain hijacking. The attacker manipulated the resolution of the domain name, redirecting users to a different website that resembles the original one.
+
+
+
+Question
+06/15
+
+Krysia is a vulnerability assessment specialist for her company. She performs a port scan on one of her company’s network devices and discovers that TCP port 80 is open.
+
+- What should Krysia conclude from her discovery?
+
+A- A web-based application might be in use.
+
+B- The network is vulnerable to an attack.
+
+C- Someone is controlling the device remotely.
+
+D- Windows file sharing is active on the device.
+
+__________THE CORRECT ANSWER IS (A)
+
+NOTE: Correct! In this scenario, Krysia should conclude that a web-based application might be in use. TCP port 80 is typically set aside for HTTP applications or web servers. So, if that port is open, a web-based application might be in use on that device.
+
+
+
+Question
+07/15
+
+Sabine is an aspiring investigative journalist planning to publish a blog post examining a local politician. To aid her research, she plans to use an analyst tool that searches for links between the data sets that she compiles.
+
+- Which guideline for gathering open-source information will help Sabine’s analyst tool perform better?
+
+A- Rely only on information that you can verify.
+
+B- Examine relevant forum discussions first.
+
+C- Gather a large amount of information.
+
+D- Use just internet sources when possible.
+
+__________THE CORRECT ANSWER IS (C)
+
+NOTE: Correct! In this scenario, Sabine should gather a large amount of information. In open-source intelligence research, the more information that you can gather, the better. Analyst tools that search for links between data sets work better with more information.
+
+
+
+Question
+08/15
+
+You are part of the cybersecurity team at your company. You notice several failed login attempts on your web server.
+
+- What should you do to better understand these login attempts?
+
+A- Run the tracert command.
+
+B- Perform a vulnerability scan.
+
+C- Use the Shodan search engine.
+
+D- Execute several ping tests
+
+__________THE CORRECT ANSWER IS (B)
+
+NOTE: Correct! Vulnerability scanning is a powerful tool for both organizations to identify vulnerabilities in their network and for attackers to find potential victims. In this scenario, you have noticed several failed login attempts, so you must identify any vulnerabilities that someone might exploit.
+
+
+
+
+Question
+09/15
+
+You’re a cybersecurity consultant advising a client on potential threats. The client asks why many cybercriminals use cryptocurrencies for their illicit activities.
+
+- How do you respond?
+
+A- Criminals can steal cryptocurrencies more easily.
+
+B- Cryptocurrencies offer anonymity to users.
+
+C- International institutions accept cryptocurrencies.
+
+D- Users can easily track cryptocurrency transactions.
+
+___________THE CORRECT ANSWER IS (B)
+
+NOTE: Correct! In this scenario, you should explain that cryptocurrencies offer anonymity and are difficult to trace. These features make cryptocurrencies popular with cybercriminals.
+
+
+
+
+Question
+10/15
+
+Imagine that you’re a cybersecurity consultant hired by a local government organization. Script kiddies have targeted the organization recently, and the organization wants to safeguard itself for future attacks from this group.
+
+- What should you recommend that the organization do to protect itself from script kiddies?
+
+A- Ensure that the patching schedule is effective and that perimeter defenses are updated.
+
+B- Assemble a fully trained workforce with protections around critical assets and backups.
+
+C- Monitor staff carefully and establish an effective and positive organizational culture.
+
+D- Verify that defenses can cope with an extended denial-of-service (DoS) attack.
+
+__________THE CORRECT ANSWER IS (A)
+
+NOTE: Correct! Script kiddies are the least advanced threat actor group, so basic cyberdefense should be sufficient for defending against them. In this scenario, the organization should ensure that its patching schedule is effective and that basic perimeter defenses are current. Protecting against other threat actor groups will require more robust defenses.
+
+
+
+Question
+11/15
+
+Imagine that you’re helping your company develop new cybersecurity policies and procedures. In a meeting, you summarize famous cybersecurity case studies to demonstrate the need for various types of policies. One case study you summarize is the 2022 Cash App breach examined in this course.
+
+- What lesson should you highlight from this breach?
+
+A- The need for strict access control policies for terminated employees
+
+B- The need to resist paying ransoms to unlock data in ransomware cases
+
+C- The need to update system and network software regularly
+
+D- The need to limit the capabilities of third parties in supply chains
+
+__________THE CORRECT ANSWER IS (A)
+
+NOTE: Correct! In the 2022 Cash App Investing breach, a former disgruntled employee at Cash App used Cash App Investing to download data from over 8 million users. Therefore, you should highlight the need for strict access control policies for terminated employees. When parting ways with an employee, an organization should revoke the employee’s access privileges immediately.
+
+
+
+Question
+12/15
+
+DataVista Technologies, a tech startup, has just experienced a malware attack that resulted in a data breach. The company hires Mustafa, a cybersecurity consultant, to investigate the attack and help prevent future ones like it. Mustafa decides to apply the Cyber Kill framework to better understand the attack and explain it to his client. He identifies events in the attack that correspond to the framework. The attacker probed the DataVista Technologies servers for vulnerabilities, chose the malware for the attack, and then sent the malware to some employees through email. In the fourth step of the Cyber Kill framework, the malware was activated.
+
+- Which of the following events in the attack corresponds to the Cyber Kill framework’s fourth step, exploitation?
+
+A- The malware creates a backdoor in the system so that the attacker can maintain network access even if the initial vulnerability is patched.
+
+B- An employee clicks a suspicious link in an email, which grants the malware access to the company’s systems.
+
+C- The attacker uses a hidden web server to establish communication with compromised systems and the malware.
+
+D- The attacker disrupts the company’s operations by tampering with the inventory management system.
+
+___________THE CORRECT ANSWER IS (B)
+
+NOTE: Correct! In this scenario, Mustafa should categorize this event as part of the Cyber Kill framework’s fourth step, exploitation. In this step, the target activates the malware, such as by opening an infected file in an email or USB flash drive. Then, the malware performs a series of instructed steps to exploit a system vulnerability.
+
+
+
+
+Question
+13/15
+
+During a busy workday, you receive an unexpected email from a coworker. In the email, your coworker asks for assistance with an urgent task. The email requests information that you don’t typically share.
+
+- What should you do?
+
+A- Report your coworker to your supervisor for requesting sensitive information.
+
+B- Provide the information since your coworker is in distress.
+
+C- Reply to the email to confirm the sender’s identity.
+
+D- Verify the sender through another channel before responding.
+
+__________THE CORRECT ANSWER IS (D)
+
+NOTE: Correct! In this scenario, you should verify the sender through another channel, such as talking to them over the phone, before responding. That way, you can confirm that your coworker actually emailed you and the request is legitimate.
+
+
+
+
+Question
+14/15
+
+A friendly stranger in a work uniform is trying to get into your workplace building. They say that someone at the head office sent them, but they forgot their pass.
+
+- What should you do?
+
+A- Ignore them and continue doing whatever you were doing before.
+
+B- Ask them to wait outside while a security guard verifies their story.
+
+C- Let them in because their uniform looks legitimate and they’re in a hurry.
+
+D- Refuse entry and call local police to have them handle the situation.
+
+___________THE CORRECT ANSWER IS (B)
+
+NOTE: Correct! In this scenario, you should ask the stranger to wait outside and ask a security guard to verify the stranger’s story. Doing so might seem rude, but you shouldn’t risk letting an unauthorized and potentially malicious actor into the building.
+
+
+
+
+Question
+15/15
+
+Imagine that ransomware infects your company’s servers.
+
+- What would the attacker likely demand for the restoration of your files?
+
+A- Physical assets that belong to the company
+
+B- Unrestricted access to the company’s databases
+
+C- A specified amount of money as ransom
+
+D- A public apology for the CEO’s alleged misdeeds
+
+____________THE CORRECT ANSWER IS (C)
+
+NOTE: Correct! In most ransomware attacks, the attacker demands money as ransom in exchange for decrypting the victim’s files.
+
+FIRST ATTEMPT YOUR SCORE WAS 87% OUT OF 100% OR 13 QUESTIONS OUT OF 15, YOU PASSED, BUT I PREFERRED TO TRY AGAIN AND CORRECT AND 2 I WRONGED, THE 2 ARE QUESTIONS (1 AND 4), I TRIED AGAIN, I WRONGED AGAIN THE 2, SO ANOTHER TIME I PASSED WITH SAME RESULTS 87%, AND LASTLY I ASKED THE GEMINI AND HELPED ME, BUT I PASSED THE FIRST ATTEMPT THAT IS WONDERFUL FOR ME FOR COURSE LIKE THIS
+
+CONGRATULATIONS YOU DID IT !!!!!!
